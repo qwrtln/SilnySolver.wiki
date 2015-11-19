@@ -1,1 +1,1 @@
-1. git merge --squash
+1. git merge -squash
