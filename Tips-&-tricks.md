@@ -1,1 +1,1 @@
-<Placeholder>
+1. git merge --squash
