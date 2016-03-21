@@ -5,7 +5,7 @@
 * trace levels  - error, allocation/deallocation, computation etc
 * macro based
 * trace activation should not require rebuilding the project
-* trace activation in make or as a system variable 
+* trace activation in makefile or as a system variable 
 * console or logfile output
 
 ##Usage
