@@ -11,5 +11,8 @@
 ##Usage
 TRACE(\<object\>, \<level\>, \<text\>, [variables to print])
 
+### Trace objects
+TRACE_ALL  - all trace objects
+
 ## Libraries we can use
 http://stahlworks.com/dev/index.php?tool=mtk
