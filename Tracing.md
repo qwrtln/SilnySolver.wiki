@@ -11,6 +11,10 @@
 ##Usage
 TRACE(\<object\>, \<level\>, \<text\>, [variables to print])
 
+##Activating traces
+Traces can be activated via make. The current command is:
+make TRACE_FLAGS=-DACT_TRACE_ALL
+
 ### Trace objects
 TRACE_ALL  - all trace objects
 
