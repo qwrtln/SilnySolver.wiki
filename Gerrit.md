@@ -9,5 +9,7 @@ Remember to fill in your own user ID.
 
 #Pushing command
 git push REMOTE HEAD:refs/for/<your_branch>
+
 REMOTE := gerrit – if cloned from Github
+
 REMOTE := origin – if cloned from Gerrit
