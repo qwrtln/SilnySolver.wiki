@@ -4,6 +4,8 @@ We keep track of our work on [Trello board](https://trello.com/b/VIoHK8fY/silnys
 
 Our documentation can be found on [Google drive](https://drive.google.com/open?id=0B94CzhkYjZMdcjdtWnRTZThqcTA)
 
+[Gerrit] (http://gerrit.megacinol.duckdns.org/)
+
 Here are some Git aliases that we use:
 
     lg = log --graph --pretty=format:'%C(bold green)%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
