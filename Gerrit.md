@@ -1,4 +1,3 @@
-Gerrit:
 Our server: http://gerrit.megacinol.duckdns.org
 
 Adding a remote named “gerrit”:
