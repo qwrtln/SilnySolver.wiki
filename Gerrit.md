@@ -8,8 +8,4 @@ git remote add gerrit ssh://_userID_@megacinol.duckdns.org:29418/SilnySolver.git
 Remember to fill in your own user ID.
 
 #Pushing command
-git push REMOTE HEAD:refs/for/\<your_branch\>
-
-REMOTE := gerrit – if cloned from Github
-
-REMOTE := origin – if cloned from Gerrit
+git push origin HEAD:refs/for/\<your_branch\>
